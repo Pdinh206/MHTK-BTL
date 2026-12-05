@@ -1,6 +1,7 @@
-﻿.ipynb_checkpoints/
+.ipynb_checkpoints/
 __pycache__/
 .DS_Store
+results/
+# thư mục kết quả của phiên bản cũ (trước khi gom về results/)
 hinh_*/
 ket_qua_*/
-results/
